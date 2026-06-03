@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <title>Automation — Glow Aesthetic Clinic</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="app-header">
+    <div class="logo-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+    </div>
+    <div class="logo-text">
+      <h1>Glow Aesthetic Clinic</h1>
+      <p>Automation Flows</p>
+    </div>
+    <span class="header-badge">6 AKTIF</span>
+  </header>
+
+  <main class="page">
+    <h2 class="page-title">Automation</h2>
+    <p class="page-subtitle">Semua berjalan otomatis — Anda tinggal lihat hasilnya</p>
+
+    <!-- Automation cards -->
+    <p class="section-label">Workflow aktif</p>
+    <div class="automation-cards" id="automationCards">
+
+      <div class="automation-card">
+        <div class="auto-icon">🤖</div>
+        <div class="auto-info">
+          <div class="auto-name">Auto-Reply Chatbot</div>
+          <div class="auto-metric">23 pesan dijawab hari ini</div>
+          <span class="badge-aktif">● AKTIF</span>
+        </div>
+        <div class="toggle-switch" data-on="true"></div>
+      </div>
+
+      <div class="automation-card">
+        <div class="auto-icon">🔔</div>
+        <div class="auto-info">
+          <div class="auto-name">Reminder H-1</div>
+          <div class="auto-metric">5 reminder terkirim hari ini</div>
+          <span class="badge-aktif">● AKTIF</span>
+        </div>
+        <div class="toggle-switch" data-on="true"></div>
+      </div>
+
+      <div class="automation-card">
+        <div class="auto-icon">📊</div>
+        <div class="auto-info">
+          <div class="auto-name">Auto-Log Google Sheets</div>
+          <div class="auto-metric">12 data tersimpan minggu ini</div>
+          <span class="badge-aktif">● AKTIF</span>
+        </div>
+        <div class="toggle-switch" data-on="true"></div>
+      </div>
+
+      <div class="automation-card">
+        <div class="auto-icon">📨</div>
+        <div class="auto-info">
+          <div class="auto-name">Follow-Up 30 Hari</div>
+          <div class="auto-metric">3 follow-up terkirim minggu ini</div>
+          <span class="badge-aktif">● AKTIF</span>
+        </div>
+        <div class="toggle-switch" data-on="true"></div>
+      </div>
+
+      <div class="automation-card">
+        <div class="auto-icon">📋</div>
+        <div class="auto-info">
+          <div class="auto-name">After-Care Instruction</div>
+          <div class="auto-metric">8 instruksi terkirim minggu ini</div>
+          <span class="badge-aktif">● AKTIF</span>
+        </div>
+        <div class="toggle-switch" data-on="true"></div>
+      </div>
+
+      <div class="automation-card">
+        <div class="auto-icon">⭐</div>
+        <div class="auto-info">
+          <div class="auto-name">Review Request</div>
+          <div class="auto-metric">2 review baru minggu ini</div>
+          <span class="badge-aktif">● AKTIF</span>
+        </div>
+        <div class="toggle-switch" data-on="true"></div>
+      </div>
+
+    </div>
+
+    <!-- Savings calculator -->
+    <p class="section-label">Kalkulator penghematan</p>
+    <div class="savings-card">
+      <h3>Berapa waktu Anda yang kami hemat?</h3>
+      <p class="savings-label">Jam dihabiskan balas WA per hari: <strong id="sliderVal">3 jam</strong></p>
+      <input type="range" class="savings-slider" id="savingsSlider" min="1" max="8" value="3">
+      <div class="savings-result">
+        <div class="savings-box">
+          <div class="sav-num" id="savHours">78</div>
+          <div class="sav-desc">jam/bulan<br>dihemat</div>
+        </div>
+        <div class="savings-box">
+          <div class="sav-num" id="savMoney" style="font-size:15px">Rp 750rb</div>
+          <div class="sav-desc">setara gaji<br>admin/bulan</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Flow diagram -->
+    <p class="section-label">Cara kerja</p>
+    <div style="background:#fff; border-radius:16px; padding:20px; box-shadow:0 2px 8px rgba(0,0,0,0.05); border:1px solid rgba(228,216,208,0.25);">
+      <p style="font-size:12px; color:var(--neutral-500); margin-bottom:16px; font-weight:500;">Contoh: alur booking otomatis</p>
+      <div class="flow-diagram">
+        <div class="flow-node trigger">📱 Customer kirim WA</div>
+        <div class="flow-arrow"></div>
+        <div class="flow-node action">🤖 Bot klasifikasi intent</div>
+        <div class="flow-arrow"></div>
+        <div class="flow-node action">📅 Tampilkan slot tersedia</div>
+        <div class="flow-arrow"></div>
+        <div class="flow-node action">✅ Konfirmasi booking</div>
+        <div class="flow-arrow"></div>
+        <div class="flow-node result">📊 Data tersimpan otomatis</div>
+        <div class="flow-arrow"></div>
+        <div class="flow-node result">🔔 Reminder H-1 terjadwal</div>
+      </div>
+      <p style="font-size:11px; color:var(--neutral-400); text-align:center; margin-top:14px;">Semua terjadi dalam hitungan detik, tanpa intervensi manual</p>
+    </div>
+
+  </main>
+
+  <!-- Bottom nav -->
+  <nav class="bottom-nav">
+    <a href="index.html" class="nav-item">
+      <svg viewBox="0 0 24 24"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <span>Home</span>
+    </a>
+    <a href="chatbot.html" class="nav-item">
+      <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      <span>Chat</span>
+    </a>
+    <a href="automation.html" class="nav-item active">
+      <svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+      <span>Auto</span>
+    </a>
+    <a href="activity.html" class="nav-item">
+      <svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+      <span>Log</span>
+    </a>
+  </nav>
+
+  <script src="js/app.js"></script>
+  <script src="js/automation.js"></script>
+</body>
+</html>
